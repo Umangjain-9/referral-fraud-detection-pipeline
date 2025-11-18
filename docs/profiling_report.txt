@@ -1,0 +1,483 @@
+--- Starting Data Profiling ---
+
+
+
+==============================
+
+Profiling Table: lead_logs
+
+==============================
+
+Total Rows: 8
+
+Schema:
+
+root
+
+ |-- id: integer (nullable = true)
+
+ |-- lead_id: string (nullable = true)
+
+ |-- source_category: string (nullable = true)
+
+ |-- created_at: timestamp (nullable = true)
+
+ |-- preferred_location: string (nullable = true)
+
+ |-- timezone_location: string (nullable = true)
+
+ |-- current_status: string (nullable = true)
+
+
+
+Column Profiles:
+
+  - Column 'id':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 8
+
+  - Column 'lead_id':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 5
+
+  - Column 'source_category':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 2
+
+  - Column 'created_at':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 5
+
+  - Column 'preferred_location':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 3
+
+  - Column 'timezone_location':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 1
+
+  - Column 'current_status':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 5
+
+
+
+==============================
+
+Profiling Table: user_referrals
+
+==============================
+
+Total Rows: 46
+
+Schema:
+
+root
+
+ |-- referral_at: timestamp (nullable = true)
+
+ |-- referral_id: string (nullable = true)
+
+ |-- referee_id: string (nullable = true)
+
+ |-- referee_name: string (nullable = true)
+
+ |-- referee_phone: string (nullable = true)
+
+ |-- referral_reward_id: string (nullable = true)
+
+ |-- referral_source: string (nullable = true)
+
+ |-- referrer_id: string (nullable = true)
+
+ |-- transaction_id: string (nullable = true)
+
+ |-- updated_at: timestamp (nullable = true)
+
+ |-- user_referral_status_id: integer (nullable = true)
+
+
+
+Column Profiles:
+
+  - Column 'referral_at':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 44
+
+  - Column 'referral_id':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 46
+
+  - Column 'referee_id':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 38
+
+  - Column 'referee_name':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 36
+
+  - Column 'referee_phone':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 33
+
+  - Column 'referral_reward_id':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 4
+
+  - Column 'referral_source':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 3
+
+  - Column 'referrer_id':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 14
+
+  - Column 'transaction_id':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 28
+
+  - Column 'updated_at':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 40
+
+  - Column 'user_referral_status_id':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 3
+
+
+
+==============================
+
+Profiling Table: user_referral_logs
+
+==============================
+
+Total Rows: 96
+
+Schema:
+
+root
+
+ |-- id: integer (nullable = true)
+
+ |-- user_referral_id: string (nullable = true)
+
+ |-- source_transaction_id: string (nullable = true)
+
+ |-- created_at: timestamp (nullable = true)
+
+ |-- is_reward_granted: boolean (nullable = true)
+
+
+
+Column Profiles:
+
+  - Column 'id':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 96
+
+  - Column 'user_referral_id':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 78
+
+  - Column 'source_transaction_id':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 18
+
+  - Column 'created_at':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 96
+
+  - Column 'is_reward_granted':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 2
+
+
+
+==============================
+
+Profiling Table: user_logs
+
+==============================
+
+Total Rows: 29
+
+Schema:
+
+root
+
+ |-- id: integer (nullable = true)
+
+ |-- user_id: string (nullable = true)
+
+ |-- name: string (nullable = true)
+
+ |-- phone_number: string (nullable = true)
+
+ |-- homeclub: string (nullable = true)
+
+ |-- timezone_homeclub: string (nullable = true)
+
+ |-- membership_expired_date: date (nullable = true)
+
+ |-- is_deleted: boolean (nullable = true)
+
+
+
+Column Profiles:
+
+  - Column 'id':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 29
+
+  - Column 'user_id':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 9
+
+  - Column 'name':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 7
+
+  - Column 'phone_number':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 9
+
+  - Column 'homeclub':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 6
+
+  - Column 'timezone_homeclub':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 2
+
+  - Column 'membership_expired_date':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 9
+
+  - Column 'is_deleted':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 2
+
+
+
+==============================
+
+Profiling Table: user_referral_statuses
+
+==============================
+
+Total Rows: 3
+
+Schema:
+
+root
+
+ |-- id: integer (nullable = true)
+
+ |-- description: string (nullable = true)
+
+ |-- created_at: timestamp (nullable = true)
+
+
+
+Column Profiles:
+
+  - Column 'id':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 3
+
+  - Column 'description':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 3
+
+  - Column 'created_at':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 2
+
+
+
+==============================
+
+Profiling Table: referral_rewards
+
+==============================
+
+Total Rows: 3
+
+Schema:
+
+root
+
+ |-- id: integer (nullable = true)
+
+ |-- reward_value: string (nullable = true)
+
+ |-- created_at: timestamp (nullable = true)
+
+ |-- reward_type: integer (nullable = true)
+
+
+
+Column Profiles:
+
+  - Column 'id':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 3
+
+  - Column 'reward_value':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 3
+
+  - Column 'created_at':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 3
+
+  - Column 'reward_type':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 1
+
+
+
+==============================
+
+Profiling Table: paid_transactions
+
+==============================
+
+Total Rows: 14
+
+Schema:
+
+root
+
+ |-- transaction_id: string (nullable = true)
+
+ |-- transaction_status: string (nullable = true)
+
+ |-- transaction_at: timestamp (nullable = true)
+
+ |-- transaction_location: string (nullable = true)
+
+ |-- timezone_transaction: string (nullable = true)
+
+ |-- transaction_type: string (nullable = true)
+
+
+
+Column Profiles:
+
+  - Column 'transaction_id':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 14
+
+  - Column 'transaction_status':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 1
+
+  - Column 'transaction_at':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 14
+
+  - Column 'transaction_location':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 6
+
+  - Column 'timezone_transaction':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 2
+
+  - Column 'transaction_type':
+
+    - Null Count: 0 (0.00%)
+
+    - Distinct Values: 2
+
+
+
+--- Data Profiling Complete ---
